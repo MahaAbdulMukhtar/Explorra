@@ -1,0 +1,82 @@
+.trip{
+    margin: 6rem 6rem;
+    color: var(--ink);
+    text-align: center;
+}
+
+.trip h1{
+    font-family: var(--font-display);
+    font-style: italic;
+    font-weight: 600;
+    font-size: 2.8rem;
+    color: var(--teal-deep);
+}
+
+.trip-card{
+    margin-top: 3rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.t-card{
+    width: 32%;
+    text-align: start;
+    background: #fff;
+    box-shadow: 0 12px 30px -12px rgba(13, 59, 62, 0.18);
+    border-radius: 12px;
+    cursor: pointer;
+    padding: 1rem 1rem 1.4rem;
+    transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+
+.t-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 36px -14px rgba(13, 59, 62, 0.28);
+}
+
+.t-image{
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.t-image img{
+    width: 100%;
+    height: 100%;
+    transition: 0.4s ease-in-out;
+    border-radius: 8px;
+}
+
+.t-image:hover img{
+    transform: scale(1.12);
+}
+
+.t-card h4{
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.3rem;
+    padding: 1rem 0 0.4rem 0;
+    color: var(--teal-deep);
+}
+
+.t-card p{
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #55504a;
+}
+
+@media screen and (max-width: 850px) {
+    .trip{
+        margin: 4rem 2rem;
+    }
+
+    .trip-card{
+        flex-direction: column;
+    }
+
+    .t-card{
+        width: 100%;
+        margin-bottom: 1.5rem;
+    }
+}
