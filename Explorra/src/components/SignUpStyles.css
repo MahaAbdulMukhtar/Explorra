@@ -1,0 +1,91 @@
+.signup-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #f0ece2 0%, var(--paper) 60%);
+  padding: 2rem;
+}
+
+.form-container {
+  background-color: #ffffff;
+  padding: 3rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px -15px rgba(13, 59, 62, 0.2);
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border-top: 4px solid var(--clay);
+}
+
+.form-container h1 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  font-size: 2.1rem;
+  color: var(--teal-deep);
+}
+
+.form-container p {
+  text-align: center;
+  color: #857f75;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.form-container form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--teal-deep);
+  gap: 0.4rem;
+}
+
+form input {
+  padding: 0.85rem 1rem;
+  border: 1.5px solid var(--sand);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: var(--font-body);
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+form input:focus {
+  border-color: var(--clay);
+}
+
+form button {
+  margin-top: 0.5rem;
+  padding: 0.9rem;
+  background-color: var(--teal-deep);
+  color: #ffffff;
+  border: none;
+  border-radius: 100px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+form button:hover {
+  background-color: var(--clay);
+}
+
+@media screen and (max-width: 480px) {
+  .form-container {
+    padding: 2rem 1.5rem;
+  }
+}
