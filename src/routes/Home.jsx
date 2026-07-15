@@ -3,6 +3,7 @@ import Hero from "../components/Hero";
 import Destination from "../components/Destination"
 import Trip from "../components/Trip";
 import Footer from "../components/Footer";
+import HeroImg from "../assets/12.jpg";
 
 function Home () {
     return (
@@ -10,7 +11,7 @@ function Home () {
         <Navbar />
         <Hero 
         cName="hero"
-        heroImg="./src/assets/12.jpg"
+        heroImg={HeroImg}
         title="Your Journey Your Story"
         text="Choose Your Favorite Destination."
         btnText="Travel Plan"
