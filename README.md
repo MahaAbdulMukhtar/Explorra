@@ -3,8 +3,9 @@
 A tour and travel website built with React — browse popular destinations, explore recent trips, and plan your next journey.
 
 <!-- Optional: add a live demo link and hero screenshot once deployed -->
-<!-- **[Live Demo](your-deploy-link-here)** -->
-<!-- ![Explorra homepage](./screenshot.png) -->
+**[Live Demo](https://explorra.vercel.app/)**
+
+![Explorra homepage](./Explorra-homepage.PNG) 
 
 ## Features
 
@@ -27,8 +28,8 @@ A tour and travel website built with React — browse popular destinations, expl
 
 ```
 src/
-├── assets/           # images used across pages
-├── components/       # reusable UI pieces
+├── assets/           
+├── components/       
 │   ├── Navbar.jsx / NavbarStyles.css
 │   ├── MenuItems.js
 │   ├── Hero.jsx / HeroStyles.css
@@ -38,15 +39,15 @@ src/
 │   ├── ContactForm.jsx / ContactFormStyles.css
 │   ├── SignUpForm.jsx / SignUpStyles.css
 │   └── Footer.jsx / FooterStyles.css
-├── routes/           # top-level pages, one per route
+├── routes/          
 │   ├── Home.jsx
 │   ├── About.jsx
 │   ├── Service.jsx
 │   ├── Contact.jsx
 │   └── SignUp.jsx
-├── App.jsx           # route definitions
-├── App.css           # global styles & design tokens
-└── main.jsx           # app entry point
+├── App.jsx           
+├── App.css           
+└── main.jsx           
 ```
 
 ## Getting Started
@@ -60,7 +61,7 @@ src/
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/explorra.git
+git clone https://github.com/MahaAbdulMukhtar/Explorra.git
 cd explorra
 
 # Install dependencies
@@ -70,15 +71,11 @@ npm install
 npm run dev
 ```
 
-The app will be available at `http://localhost:5173` by default.
-
 ### Build for production
 
 ```bash
 npm run build
 ```
-
-Output is generated in the `dist/` folder.
 
 ## Routes
 
@@ -90,23 +87,6 @@ Output is generated in the `dist/` folder.
 | `/contact`  | Contact — message form |
 | `/signup`   | Sign Up — account creation form |
 
-## Design System
-
-| Token           | Value              | Use                        |
-|-----------------|--------------------| ----------------------------|
-| `--teal-deep`   | `#0d3b3e`          | Primary brand color, headings |
-| `--clay`        | `#d9713c`          | Accent / call-to-action     |
-| `--paper`       | `#faf6ef`          | Background                  |
-| `--font-display`| Fraunces (italic)  | Headings, logo               |
-| `--font-body`   | Work Sans          | Body text                   |
-
-## Roadmap
-
-<!-- Fill in with whatever's actually planned -->
-- [ ] Wire up sign up / contact form submission
-- [ ] Add favicon and app icons
-- [ ] Deploy to production
-
 ## License
 
-<!-- Add your license of choice, e.g. MIT -->
+MIT © Maha Abdul Mukhtar
