@@ -10,7 +10,7 @@ function Home () {
         <Navbar />
         <Hero 
         cName="hero"
-        heroImg="./src/assets/12.jpg"
+        heroImg="../assets/12.jpg"
         title="Your Journey Your Story"
         text="Choose Your Favorite Destination."
         btnText="Travel Plan"
