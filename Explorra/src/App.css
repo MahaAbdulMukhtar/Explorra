@@ -1,0 +1,31 @@
+
+:root {
+  --ink: #1a1814;
+  --paper: #faf6ef;
+  --teal-deep: #0d3b3e;
+  --teal: #145c60;
+  --clay: #d9713c;
+  --clay-light: #f0a578;
+  --sand: #e8dfd0;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Work Sans', sans-serif;
+
+  --ease: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.App {
+  text-align: center;
+}
